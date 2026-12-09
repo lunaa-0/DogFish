@@ -129,7 +129,7 @@ void parseGo(const std::string& command, Board& board, TranspositionTable &tt) {
 void uciLoop(Board& board, TranspositionTable &tt) {
     // Print engine info at the start
     std::cout << "id name DogFish" << std::endl;
-    std::cout << "id author Jonatan" << std::endl;
+    std::cout << "id author Luna Dieks" << std::endl;
     std::cout << "uciok" << std::endl;
 
     std::string input;
